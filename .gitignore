@@ -1,2 +1,9 @@
-EDA_Help
-.venv
+.venv/
+venv/
+res/
+plots/
+EDA_Help/
+__pycache__/
+*.pyc
+*.zip
+
