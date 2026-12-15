@@ -1,6 +1,9 @@
 .venv/
 venv/
+res/
+plots/
 EDA_Help/
 __pycache__/
 *.pyc
-res/train_clean.csv
+*.zip
+
